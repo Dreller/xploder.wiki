@@ -1,1 +1,1 @@
-I would appreciate any help to improve my code, feel free to send a [suggestion](https://github.com/Dreller/xploder/issues/new?labels=suggestion) issue.
+I would appreciate any help to improve my code, feel free to send a [suggestion](https://github.com/Dreller/xploder/issues/new?labels=suggestion) or [any other issue](https://github.com/Dreller/xploder/issues/new/choose).  Thanks!
