@@ -1,4 +1,4 @@
-> **Please, feel free to [create an issue](https://github.com/Dreller/xploder/issues/new?labels=refactor) to suggest enhancements to protect or deconstruct the file !**
+> **Please, feel free to [create an issue](https://github.com/Dreller/xploder/issues/new?labels=suggestion) to suggest enhancements to protect or deconstruct the file !**
 
 This first edition of `xploder` deconstruct a file like that:
 1. If a `key` is provided to the `boom()` function, the file is encrypted using:
